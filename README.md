@@ -4,7 +4,7 @@ The Hotelier Global website. Plain HTML, CSS and a little JavaScript, with no bu
 
 - `index.html`: page content, including the social links in the footer
 - `style.css`: layout for phone, tablet and desktop
-- `site.js`: department tabs and the join form
+- `site.js`: the join form
 - `CNAME`: the domain for GitHub Pages
 
 Changes pushed to `main` go live once GitHub Pages is on.
