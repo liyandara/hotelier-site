@@ -77,7 +77,7 @@ footer a{display:inline-block;padding:10px 0;text-underline-offset:4px}
  .links a{font-size:clamp(13px,3.7vw,15px)}
 }
 @media(max-width:560px){
- .hero{min-height:min(84svh,660px);justify-content:flex-end;padding-bottom:44px;background-image:linear-gradient(rgba(12,12,12,.82),rgba(12,12,12,.3) 130px,rgba(12,12,12,.12) 40%,rgba(12,12,12,.86)),url(assets/hero-phone.jpg)}
+ .hero{min-height:min(84svh,660px);justify-content:flex-end;padding-bottom:44px;background-image:linear-gradient(rgba(12,12,12,.82),rgba(12,12,12,.3) 130px,rgba(12,12,12,.12) 40%,rgba(12,12,12,.86)),url(assets/hero-phone.jpg);background-size:cover;background-position:center}
  .hero .btn,form .btn{width:100%}
  footer .in{flex-direction:column;align-items:flex-start}
 }
